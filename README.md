@@ -31,7 +31,7 @@ The codebase is structured into independent Python modules communicating over an
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/guizinwf1-alt/RON-35.git
    cd RON-35
    python -m venv venv
    venv\Scripts\activate
