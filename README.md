@@ -27,7 +27,35 @@ The codebase is structured into independent Python modules communicating over an
 - [x] 3D-printable 4-wheel rover chassis and upper bust geometry
 - [ ] ESP32 serial protocol for wheel motors and neck servos
 - [ ] STL files and wiring diagram upload
+- [ ] ## Quick Start
+
+1. **Clone the repository and create a virtual environment:**
+   ```bash
+   git clone https://github.com
+   cd RON-35
+   python -m venv venv
+   venv\Scripts\activate
+   ```
+
+2. **Install all Python dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Build the local LLM model on your GPU (via Ollama):**
+   ```bash
+   ollama pull qwen2.5:3b
+   ollama pull nomic-embed-text
+   ollama create ron35 -f Modelfile
+   ```
+
+4. **Run RON-35:**
+   ```bash
+   python ron_cerebro.py
+   ```
+   
 
 ## License
 
 MIT
+
